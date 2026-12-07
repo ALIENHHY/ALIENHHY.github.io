@@ -34,7 +34,7 @@ My research interest includes neural machine translation and computer vision. I 
 -->
 
 # 🔥 News
-- *2026.11*: Confundo has been featured by the Croucher Foundation. <a href="https://github.com/HKU-TASR/Confundo" target="_blank">[code]</a> <a href="https://croucher.org.hk/en/news/how-ai-answers-can-mislead-even-with-sources" target="_blank">[Link]</a>
+- *2026.11*: *Confundo* has been featured by the Croucher Foundation. <a href="https://github.com/HKU-TASR/Confundo" target="_blank">[code]</a> <a href="https://croucher.org.hk/en/news/how-ai-answers-can-mislead-even-with-sources" target="_blank">[Link]</a>
 - *2026.06*: 🎉🎉 *Confundo*, an RL-based RAG poisoning attack, has been accepted to **USENIX Security'26**! *(362/3028 ≈ 12.0%)*
 - *2025.08*: 🎉🎉 *MirrorMind*, an agentic interview simulator, has been accepted to **ADMA'25**!
 - *2025.06*: I graduated from NJUST, and was honored with *Outstanding Graduate*!
@@ -44,7 +44,7 @@ My research interest includes neural machine translation and computer vision. I 
 # 📝 Selected Publications
 **Note:** $\clubsuit$ means *co-first author*, and $\dagger$ means *coresponding author*.
 
-![](https://img.shields.io/badge/SEC%2726-green) **Haoyang Hu**, Zhejun Jiang, Yueming Lyu, Junyuan Zhang, Yi Liu, and Ka-Ho Chow, *"Confundo: Learning to Generate Robust Poison for Practical RAG Systems."* The 35th USENIX Security Symposium, Baltimore, MD, USA. *(362/3028)* <a href="https://www.usenix.org/system/files/usenixsecurity26-hu-haoyang.pdf" target="_blank">[paper]</a> <a href="https://github.com/HKU-TASR/Confundo" target="_blank">[code]</a> <a href="https://www.promptfoo.dev/lm-security-db/vuln/context-robust-rag-poisoning-90c112bc" target="_blank">[promptfoo]</a> <a href="https://github.com/HKU-TASR/Confundo" target="_blank">[code]</a> <a href="https://croucher.org.hk/en/news/how-ai-answers-can-mislead-even-with-sources" target="_blank">[Croucher Foundation]</a>
+![](https://img.shields.io/badge/SEC%2726-green) **Haoyang Hu**, Zhejun Jiang, Yueming Lyu, Junyuan Zhang, Yi Liu, and Ka-Ho Chow, *"Confundo: Learning to Generate Robust Poison for Practical RAG Systems."* The 35th USENIX Security Symposium, Baltimore, MD, USA. <a href="https://www.usenix.org/system/files/usenixsecurity26-hu-haoyang.pdf" target="_blank">[paper]</a> <a href="https://github.com/HKU-TASR/Confundo" target="_blank">[code]</a> <a href="https://www.promptfoo.dev/lm-security-db/vuln/context-robust-rag-poisoning-90c112bc" target="_blank">[promptfoo]</a> <a href="https://github.com/HKU-TASR/Confundo" target="_blank">[code]</a> <a href="https://croucher.org.hk/en/news/how-ai-answers-can-mislead-even-with-sources" target="_blank">[Croucher Foundation]</a>
 
 ![](https://img.shields.io/badge/ADMA%2725-green) Shiwen Liu, Xu Dong, **Haoyang Hu$^\dagger$**, and Di Wu. *"MirrorMind: A Dual-Agent AI Interview Simulator Powered by LLMs."* The 21st International Conference on Advanced Data Mining and Applications, Kyoto, Japan. <a href="https://dl.acm.org/doi/10.1007/978-981-95-3456-2_26" target="_blank">[paper]</a> <a href="https://github.com/ShvenLyons/MirrorMind" target="_blank">[code]</a>
 
